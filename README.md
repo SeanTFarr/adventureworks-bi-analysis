@@ -1,4 +1,4 @@
-# AdventureWorks
+# AdventureWorks BI Analysis
 
 A learning and portfolio repo for BI analysis using Microsoft's
 AdventureWorks sample database.

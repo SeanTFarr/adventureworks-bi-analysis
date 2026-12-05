@@ -1,4 +1,4 @@
-# AdventureWorks – Project notes for Claude
+# AdventureWorks BI Analysis – Project notes for Claude
 
 <!-- My personal preferences (skill levels, how to respond, check-before-changing rules)
      live in the parent folder's CLAUDE.md (C:\Users\kyobu\Projects\CLAUDE.md),
@@ -9,7 +9,7 @@ Practice repo for SQL, Power BI, Excel, and Python analysis using the
 Microsoft AdventureWorks sample database. It is also the template for how
 we set up future project repos together.
 
-## Environment (fill in / confirm)
+## Environment
 - Database: AdventureWorks (DW) on SQL Server (17.0.1000 RTM)
 - Tools: SSMS / VS Code, Power BI Desktop, Excel, Python
 

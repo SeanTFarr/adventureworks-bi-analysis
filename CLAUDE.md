@@ -10,7 +10,8 @@ Microsoft AdventureWorks sample database. It is also the template for how
 we set up future project repos together.
 
 ## Environment
-- Database: AdventureWorks (DW) on SQL Server (17.0.1000 RTM)
+- Database: AdventureWorks2025 (OLTP sample) on local SQL Server 2025 (17.0.1000), server `localhost`
+- Connecting: the server uses a self-signed certificate. Use "Trust server certificate" in SSMS/VS Code, or `-C` with sqlcmd
 - Tools: SSMS / VS Code, Power BI Desktop, Excel, Python
 
 ## Folder layout
